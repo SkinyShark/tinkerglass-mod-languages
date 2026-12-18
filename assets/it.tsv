@@ -1,0 +1,288 @@
+, given up	, rinuncia
+, starting it again	, riavvio in corso
+1 to 32 bytes, no quotes or backslashes.	Da 1 a 32 byte, senza virgolette né barre rovesciate.
+2.4 GHz channel	Canale 2,4 GHz
+20 MHz keeps more colour and less grain on a weak link. 10 MHz leaves the radio more spare time. The picture starts again within a second.	20 MHz mantiene più colore e meno grana con un collegamento debole. 10 MHz lascia alla radio più tempo libero. L'immagine riparte entro un secondo.
+5 GHz channel	Canale 5 GHz
+5 GHz hotspot	Hotspot 5 GHz
+8 to 63 ASCII characters; empty is open. Default is public: change it.	Da 8 a 63 caratteri ASCII; vuoto = aperta. Quella predefinita è pubblica: cambiala.
+A calm background for the home screen, drawn on the goggles, or your own picture.	Uno sfondo tranquillo per la schermata iniziale, disegnato dal visore, o una tua immagine.
+Adds mod entries to the goggles' More menu and starts their apps.	Aggiunge le voci dei mod al menu More del visore e ne avvia le app.
+After applying	Dopo l'applicazione
+Aircraft List	Elenco aeromobili
+All	Tutte
+All channels	Tutti i canali
+All four	Tutte e quattro
+All four antennas: a 6 MHz low-pass on the combined signal before its phase is taken. On recordings of a weak link about 1 dB less noise, the finest detail a little softer. Applies at once.	Tutte e quattro le antenne: un passa-basso a 6 MHz sul segnale combinato prima di ricavarne la fase. Su registrazioni di un collegamento debole circa 1 dB di rumore in meno, i dettagli più fini un po' più morbidi. Si applica subito.
+All levels	Tutti i livelli
+All logs	Tutti i log
+All mods	Tutte le mod
+Analog	Analogico
+Analog 5.8 GHz video, received by the goggles' own radio.	Video analogico a 5,8 GHz, ricevuto dalla radio del visore.
+Analog FPV	FPV analogico
+Analog channels	Canali analogici
+Analog quick bar	Barra rapida analog.
+Answer discovery	Rispondi alla ricerca
+Answer tg screencast --discover on the network link. Takes effect without restarting the bridge.	Rispondi a tg screencast --discover sulla rete. Ha effetto senza riavviare il bridge.
+Antennas	Antenne
+Any picture; it is scaled to 1920×1080 in the browser. Uploading chooses My picture as the background.	Qualsiasi immagine; il browser la scala a 1920×1080. Il caricamento sceglie La mia immagine come sfondo.
+Applied	Applicato
+Apply changes	Applica modifiche
+Apply to all sounds	Per tutti i suoni
+Applying…	Applicazione…
+Armed	Armato
+BACK  apply & leave	BACK  applica ed esci
+BACK  categories	BACK  categorie
+BACK  close	BACK  chiudi
+BACK  mods	BACK  mod
+BACK  stop	BACK  ferma
+BAND	BANDA
+Background	Sfondo
+Background picture	Immagine di sfondo
+Band and channel	Banda e canale
+Band and channel at the foot of the picture	Banda e canale in fondo all'immagine
+Bandwidth	Larghezza banda
+Best	Migliore
+Best one	La migliore
+Bottom	In basso
+Bubble	Bolla
+Buzzer volume	Volume cicalino
+CHANNEL	CANALE
+CHANNELS	CANALI
+CP offload	Scarico su CP
+Cancel	Annulla
+Cast	Trasmetti
+Categories	Categorie
+Center	Centro
+Channel	Canale
+Channel filter	Filtro canali
+Chime	Rintocco
+Choose how the goggles' button clicks sound (soft clicks, chimes, bubbles, wood or a quiet tick) and how loud the buzzer is.	Scegli il suono dei clic dei tasti del visore (clic morbidi, rintocchi, bolle, legno o un tic leggero) e il volume del cicalino.
+Choose the typefaces of the OSD: the flight controller's overlay (Betaflight / INAV) and the goggles' own readouts.	Scegli i font dell'OSD: l'overlay del controllore di volo (Betaflight / INAV) e le indicazioni proprie del visore.
+Click filter	Filtro clic
+Common bands	Bande comuni
+DJI picture	Immagine DJI
+DJI's double tap on the goggles opens the front cameras' Real View. Off: a double tap no longer opens it; one while Real View is open still closes it.	Il doppio tocco DJI sul visore apre la Real View delle fotocamere frontali. Disattivo: il doppio tocco non la apre più; con la Real View aperta la chiude ancora.
+DJI's list names this row DJI Avata; it is the aircraft type the firmware calls DJI Neo 3.	L'elenco DJI chiama questa riga DJI Avata; è il tipo di velivolo che il firmware chiama DJI Neo 3.
+Discovery port	Porta di ricerca
+Double tap opens Real View	Doppio tocco apre Real View
+Each line takes the smoothed black level instead of its own: fewer bright and dark stripes on a weak link. Applies at once.	Ogni riga usa il livello del nero livellato invece del proprio: meno strisce chiare e scure con un collegamento debole. Si applica subito.
+Error	Errore
+Errors	Errori
+Extra large	Molto grande
+FREQUENCY	FREQUENZA
+Failed	Non riuscito
+Goggles OSD typeface	Font OSD del visore
+HUD position	Posizione HUD
+HUD size	Dimensione HUD
+Hide aircraft you don't fly from the goggles' Select Aircraft list.	Nascondi dall'elenco Select Aircraft del visore i velivoli che non usi.
+Hold lost lines	Mantieni righe perse
+Hotspot country	Paese hotspot
+Hotspot name	Nome hotspot
+Hotspot or joined network, as Mode picks	Hotspot o rete, secondo la modalità
+Hotspot password	Password hotspot
+Idle	Inattivo
+In Select Aircraft, pick ANALOG	In Scegli aeromobile: ANALOG
+It stays off after reboots, until you turn it on from the PC.	Resta spento dopo i riavvii, finché non lo riattivi dal PC.
+Join band	Banda di connessione
+Joystick left opens tinkerglass	Joystick sx apre tinkerglass
+LEFT RIGHT  adjust   ·   OK  step	LEFT RIGHT  regola   ·   OK  passo
+LEFT RIGHT  change	LEFT RIGHT  cambia
+LEFT RIGHT  change   ·   OK  list	LEFT RIGHT  cambia   ·   OK  elenco
+Language	Lingua
+Languages	Lingue
+Large	Grande
+Left	Sinistra
+Level	Livello
+Line and field syncs are taken only where the camera's timing puts them; in noise the picture keeps its place instead of tearing or jumping. Off: any sync pulse is taken. Applies at once.	I sincronismi di riga e di semiquadro sono presi solo dove li pone il timing della camera; nel rumore l'immagine resta ferma invece di strapparsi o saltare. Disattivo: si prende qualsiasi impulso di sincronismo. Si applica subito.
+Lines with nothing of the picture left (the signal gone for a moment) show the frame before's, for up to two frames. Applies at once.	Le righe senza immagine (segnale perso per un attimo) mostrano quelle del fotogramma precedente, fino a due fotogrammi. Si applica subito.
+Loudness of the button clicks, and with Apply to all sounds on of every buzzer sound (100 % = as designed; Original at 100 % is exactly stock).	Volume dei clic dei tasti e, con Per tutti i suoni attivo, di ogni suono del cicalino (100 % = come previsto; Original al 100 % è esattamente di serie).
+Made in the app from a TTF (or by gen_ofa.py); goggles_font=uploaded serves it. One atlas holds all four OSD sizes.	Creato nell'app da un TTF (o con gen_ofa.py); goggles_font=uploaded lo fornisce. Un atlante contiene tutte e quattro le dimensioni OSD.
+Made in the app from a TTF; font=uploaded serves it, the symbols still come from icons.	Creato nell'app da un TTF; font=uploaded lo fornisce, i simboli vengono ancora da icons.
+Medium	Medio
+Melody / Mute	Melodia / Muto
+Middle	Centro
+Mixes still parts of the picture with the frame before: less grain. Applies at once.	Mescola le parti ferme dell'immagine con il fotogramma precedente: meno grana. Si applica subito.
+Mode	Modalità
+Mode picks the hotspot or a network to join	Modalità: hotspot o rete a cui unirsi
+My picture	La mia immagine
+Native 2x	Nativo 2x
+Network	Rete
+Network name	Nome rete
+Network password	Password rete
+No channels yet	Ancora nessun canale
+No errors in the log	Nessun errore nel log
+No lines	Nessuna riga
+No mod reports a status	Nessuna mod ha uno stato
+No mods	Nessun mod
+No unsaved changes	Nessuna modifica in sospeso
+No video	Nessun video
+No video found	Nessun video trovato
+Not applied	Non applicato
+Not in the last search	Non nell'ultima ricerca
+Not powered off	Non spento
+Not rebooted	Non riavviato
+Not saved	Non salvato
+Not sent	Non inviato
+Not started	Non avviato
+Not stopped	Non fermato
+Not turned off	Non disattivato
+OK  apply	OK  applica
+OK  close	OK  chiudi
+OK  list   ·   LEFT RIGHT  filters   ·   DOWN  lines	OK  elenco   ·   LEFT RIGHT  filtri   ·   DOWN  righe
+OK  open	OK  apri
+OK  open   ·	OK  apri   ·
+OK  run	OK  avvia
+OK  show the line   ·   UP DOWN  scroll	OK  mostra riga   ·   UP DOWN  scorri
+OK  switch	OK  cambia
+OK TO TUNE	OK PER SINTONIZZARE
+OSD Fonts	Font OSD
+Off at power-on, not stopped	Spento all'avvio, non fermato
+On air: OK again	In onda: di nuovo OK
+On the home screen, push the joystick left to open this console. Left in DJI's menus, panels and dialogs stays DJI's.	Nella schermata iniziale, spingi il joystick a sinistra per aprire questa console. Sinistra nei menu, pannelli e finestre DJI resta a DJI.
+On: channels 36 to 48. Off: use the 2.4 GHz hotspot channel. Check your local rules before outdoor use.	Attivo: canali da 36 a 48. Disattivo: usa il canale dell'hotspot a 2,4 GHz. Verifica le norme locali prima dell'uso all'aperto.
+On: the volume and Mute (Off) also cover warnings, recording and every other buzzer sound. Off: those keep the stock volume and always sound.	Attivo: il volume e Muto (disattivo) valgono anche per avvisi, registrazione e ogni altro suono del cicalino. Disattivo: questi mantengono il volume di serie e suonano sempre.
+Original	Originale
+Overlay symbols	Simboli overlay
+Overlay typeface	Font overlay
+Owns the hardware that has room for one user and shares it with mods: the head IMU (more to come).	Gestisce l'hardware che ammette un solo utente e lo condivide con i mod: l'IMU della testa (altro in arrivo).
+PC Display	Display PC
+Password of the network to join. Empty: open network.	Password della rete a cui collegarsi. Vuoto: rete aperta.
+Phase	Fase
+Phase impulses	Impulsi di fase
+Picture shape	Formato immagine
+Power off	Spegni
+Power off now	Spegni ora
+Power off the goggles?	Spegnere il visore?
+Powering off…	Spegnimento…
+RECENT ERRORS	ERRORI RECENTI
+Radio not restored	Radio non ripristinata
+Range	Intervallo
+Reboot	Riavvia
+Reboot now	Riavvia ora
+Reboot the goggles?	Riavviare il visore?
+Rebooting…	Riavvio…
+Reception HUD	HUD ricezione
+Refused: O4 armed	Rifiutato: O4 armato
+Right	Destra
+Runs after applying	Attivo dopo l'applicazione
+SEARCH	RICERCA
+SET IN THE WEB APP	IMPOSTA NELL'APP WEB
+SIGNAL	SEGNALE
+STATUS	STATO
+Scan	Scansione
+Screen Cast	Trasmissione schermo
+Search	Ricerca
+Search again	Cerca di nuovo
+Search on open	Cerca all'apertura
+Searching	Ricerca
+Serves the control interfaces of the tinkerglass USB mode: status, settings, files and app starts for the web app and PC apps, without ADB.	Fornisce le interfacce di controllo della modalità USB di tinkerglass: stato, impostazioni, file e avvio app per la web app e le app PC, senza ADB.
+Set the country where you use the 5 GHz hotspot. Empty uses US, not a worldwide regulatory domain.	Imposta il paese in cui usi l'hotspot a 5 GHz. Vuoto usa US, non un dominio normativo mondiale.
+Settings	Impostazioni
+Shows at once. My picture: the one you upload in the app (DJI's while there is none).	Si vede subito. La mia immagine: quella caricata nell'app (quella DJI finché non ce n'è una).
+Single	Singola
+Single samples	Campioni singoli
+Small	Piccolo
+Soft click	Clic leggero
+Sounds	Suoni
+Starting…	Avvio…
+Status	Stato
+Status icons	Icone di stato
+Steady black level	Livello del nero stabile
+Stop	Ferma
+Stop tinkerglass?	Fermare tinkerglass?
+Stop until reboot	Ferma fino al riavvio
+Stopping mods…	Arresto mod…
+Stopping…	Arresto…
+Stops the picture	Ferma l'immagine
+Stream port	Porta stream
+Stream to a PC over USB or the network (see Network)	Trasmetti a un PC via USB o rete (vedi Rete)
+Switch it on to stream to a PC	Attiva per trasmettere a un PC
+Sync flywheel	Volano di sincronismo
+System	Sistema
+TCP port of the stream on the network link, 1 to 65535. An active bridge switches listeners without interrupting its viewer.	Porta TCP dello stream sulla rete, da 1 a 65535. Un bridge attivo cambia listener senza interrompere chi guarda.
+Temporal filter	Filtro temporale
+The Wi-Fi network to join. 1 to 32 bytes, no quotes or backslashes.	La rete Wi-Fi a cui collegarsi. Da 1 a 32 byte, senza virgolette né barre rovesciate.
+The goggles on a network: their own Wi-Fi hotspot, or a Wi-Fi network they join.	Il visore in rete: il suo hotspot Wi-Fi o una rete Wi-Fi a cui si collega.
+The goggles turn off until you press the power button.	Il visore si spegne finché non premi il tasto di accensione.
+The goggles' console (More → tinkerglass): Home, a page per installed mod with its switches, settings and status, and the logs.	La console del visore (More → tinkerglass): Home, una pagina per ogni mod installato con interruttori, impostazioni e stato, e i log.
+The goggles' own readouts (voltage, battery, timer, bitrate). dji = DJI's own typeface, nothing served. A change reloads the goggles' UI (about a second).	Le indicazioni proprie del visore (tensione, batteria, timer, bitrate). dji = font originale DJI, nulla viene fornito. Una modifica ricarica l'interfaccia del visore (circa un secondo).
+The installed mods: their switches, settings, status and logs	Mod installate: interruttori, impostazioni, stato e log
+The language of the tinkerglass menus. Shows at once.	La lingua dei menu di tinkerglass. Si vede subito.
+The melody of the move, select and back clicks and the connected chime. Off mutes them, and with Apply to all sounds on every other sound too, warnings included.	La melodia dei clic di spostamento, selezione e indietro e del rintocco di connessione. Disattivo li silenzia e, con Per tutti i suoni attivo, anche ogni altro suono, avvisi compresi.
+The mods start again after the reboot.	Le mod ripartono dopo il riavvio.
+The mods stop now and start again after the next reboot. Settings stay.	Le mod si fermano ora e ripartono al prossimo riavvio. Impostazioni invariate.
+The reception HUD's size.	Dimensione dell'HUD ricezione.
+The status pills mods declare, on the goggles' screen next to DJI's own readouts. all: every pill, coloured when on and muted grey when off. active: only those that are on. off: none.	Le pillole di stato dichiarate dai mod, sullo schermo del visore accanto alle indicazioni DJI. all: tutte, colorate se attive e grigio tenue se no. active: solo quelle attive. off: nessuna.
+The switch that keeps tinkerglass off at power-on could not be set.	Impossibile impostare l'opzione che tiene tinkerglass spento all'avvio.
+The tinkerglass menus in German, French, Italian or Spanish.	I menu di tinkerglass in tedesco, francese, italiano o spagnolo.
+Tick	Tic
+Top	In alto
+Top, Middle or Bottom of the side bars with Left and Right. With Center: the bottom edge with Bottom, else the top.	In alto, Centro o In basso delle barre laterali con Sinistra e Destra. Con Centro: il bordo inferiore con In basso, altrimenti quello superiore.
+Tune the analog radio, search the band	Sintonizza la radio analog., cerca nella banda
+Tuned, not saved	Sintonizzato, non salvato
+Turn off	Disattiva
+Turn off permanently	Disattiva per sempre
+Turn off tinkerglass?	Disattivare tinkerglass?
+Turning off…	Disattivazione…
+Two	Due
+Two combined	Due combinate
+UDP port, 1 to 65535. For a non-default port use tg screencast --discover --discovery-port=PORT.	Porta UDP, da 1 a 65535. Per una porta non predefinita usa tg screencast --discover --discovery-port=PORT.
+UP DOWN  choose   ·   OK  pick   ·   BACK	UP DOWN  scegli   ·   OK  prendi   ·   BACK
+Use the goggles as a PC monitor	Usa il visore come monitor PC
+Use the goggles as a PC monitor over USB, with head tracking.	Usa il visore come monitor del PC via USB, con head tracking.
+Warning	Avviso
+Warnings + errors	Avvisi + errori
+Watch the drone's video on a PC over USB or the network.	Guarda il video del drone su un PC via USB o rete.
+Where to scan and join. both: 2.4 and 5 GHz. 5low: channels 36 to 48. 5: 5 GHz below 5.725 GHz. 24: 2.4 GHz only.	Dove cercare e collegarsi. both: 2,4 e 5 GHz. 5low: canali da 36 a 48. 5: 5 GHz sotto 5,725 GHz. 24: solo 2,4 GHz.
+Wood	Legno
+Your own goggles OSD typeface (.ofa)	Il tuo font OSD del visore (.ofa)
+Your own typeface (.dpf)	Il tuo font (.dpf)
+a PC or phone	un PC o telefono
+a device	un dispositivo
+a long command file, only its beginning is read	un file di comandi lungo, se ne legge solo l'inizio
+a search	una ricerca
+a setting changed: the picture starts again	un'impostazione è cambiata: l'immagine riparte
+all	tutti
+all 8 samples inside [lo, hi]	tutti gli 8 campioni in [lo, hi]
+all four	tutte e quattro
+all four combined	tutte e quattro combinate
+an O4 aircraft is armed: the radio stays with it	un velivolo O4 è armato: la radio resta con lui
+auto = the canvas's own set (Betaflight's art on the BF canvas, INAV's on the INAV canvas).	auto = il set proprio del canvas (la grafica di Betaflight sul canvas BF, quella di INAV sul canvas INAV).
+auto = the canvas's own symbols; dji = DJI's own art with your typeface (nothing of it is stored).	auto = i simboli propri del canvas; dji = la grafica DJI con il tuo font (non se ne salva nulla).
+back to digital	torno al digitale
+connect over USB	collega via USB
+enabled, no input frame	attivo, nessun fotogramma in ingresso
+eyepiece-pc (PC app)	eyepiece-pc (app PC)
+giving up, back to digital	rinuncia, torno al digitale
+it did not come back	non è tornato
+it did not come up after the reset	non si è avviato dopo il reset
+it did not start with the hook	non si è avviato con l'hook
+its boot loader did not come up	il suo bootloader non si è avviato
+its interface is taken	la sua interfaccia è occupata
+its search does not follow us	la sua ricerca non ci segue
+loading the radio	caricamento della radio
+loading the radio again for 10 MHz	ricaricamento della radio per 10 MHz
+more	altri
+no prompt from the boot loader	nessun prompt dal bootloader
+not on USB	non su USB
+not set	non impostato
+off	disattivo
+on	attivo
+on air	in onda
+start the firmware	avviare il firmware
+the 2.4 GHz module is quiet	il modulo a 2,4 GHz tace
+the 2.4 GHz module stays on	il modulo a 2,4 GHz resta acceso
+the best one	la migliore
+the best two	le due migliori
+the boot loader was not taken	il bootloader non è stato preso
+the hook did not arrive whole	l'hook non è arrivato intero
+the hook does not answer	l'hook non risponde
+the picture hangs	l'immagine è bloccata
+the radio does not follow the level, the goggles do	la radio non segue il livello, il visore sì
+the radio is put back once the aircraft is disarmed	la radio viene restituita appena il velivolo è disarmato
+the receive hook does not answer	l'hook di ricezione non risponde
+the stock service does not start	il servizio di serie non si avvia
+the stock service does not stop	il servizio di serie non si ferma
+the stock service does not stop, resetting all the same	il servizio di serie non si ferma, reset comunque
+two combined	due combinate
