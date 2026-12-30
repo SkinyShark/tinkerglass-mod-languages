@@ -217,7 +217,7 @@ The mods stop now and start again after the next reboot. Settings stay.	Les mods
 The reception HUD's size.	Taille du HUD de réception.
 The status pills mods declare, on the goggles' screen next to DJI's own readouts. all: every pill, coloured when on and muted grey when off. active: only those that are on. off: none.	Les pastilles d'état déclarées par les mods, sur l'écran des lunettes à côté des indications DJI. all : toutes, en couleur si actives et en gris atténué sinon. active : seulement celles actives. off : aucune.
 The switch that keeps tinkerglass off at power-on could not be set.	Impossible de régler l'option qui garde tinkerglass éteint au démarrage.
-The tinkerglass menus in German, French, Italian or Spanish.	Les menus tinkerglass en allemand, français, italien ou espagnol.
+The tinkerglass menus in German, French, Italian, Spanish or Portuguese.	Les menus tinkerglass en allemand, français, italien, espagnol ou portugais.
 Tick	Tic
 Top	Haut
 Top, Middle or Bottom of the side bars with Left and Right. With Center: the bottom edge with Bottom, else the top.	Haut, Milieu ou Bas des barres latérales avec Gauche et Droite. Avec Centre : le bord inférieur avec Bas, sinon le haut.

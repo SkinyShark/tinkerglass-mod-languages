@@ -1,6 +1,7 @@
 # Languages — a tinkerglass mod
 
-The tinkerglass menus on the DJI Goggles 3 in **Deutsch, Français, Italiano or Español**.
+The tinkerglass menus on the DJI Goggles 3 in **Deutsch, Français, Italiano, Español or
+Português (Brasil)**.
 
 Pick the language on the goggles: More → tinkerglass → Mods → Languages. The console, every mod's
 page and settings, the analog channel list and its quick bar change at once. Only what is shown

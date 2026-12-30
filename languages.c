@@ -27,6 +27,7 @@ static const tg_host *H;
 
 static const struct { const char *name, *code; } LANGS[] = {
     { "Deutsch", "de" }, { "Français", "fr" }, { "Italiano", "it" }, { "Español", "es" },
+    { "Português", "pt" },
 };
 
 static int copy(const char *from, const char *to) {

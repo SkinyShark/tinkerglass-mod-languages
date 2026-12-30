@@ -4,7 +4,7 @@
   "id": "languages",
   "name": "Languages",
   "version": "0.1.0",
-  "summary": "The tinkerglass menus in German, French, Italian or Spanish.",
+  "summary": "The tinkerglass menus in German, French, Italian, Spanish or Portuguese.",
   "description": "Pick a language on the goggles (More → tinkerglass → Mods → Languages): the console, every mod's page and settings, the analog channel list and quick bar show in it at once. Only what is shown changes: settings are stored as before, and a text the language does not know stays English. DJI's own menus keep the goggles' language. Needs a tinkerglass platform that reads run/ui/language (tinkerglass-org/tinkerglass, the ui language change).",
   "authors": [
     {
@@ -40,7 +40,8 @@
         "Deutsch",
         "Français",
         "Italiano",
-        "Español"
+        "Español",
+        "Português"
       ],
       "help": "The language of the tinkerglass menus. Shows at once.",
       "live": true
